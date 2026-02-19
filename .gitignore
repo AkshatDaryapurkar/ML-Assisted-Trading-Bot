@@ -1,0 +1,24 @@
+# Exclude UI code as requested
+dashboard/
+
+# Data and large CSVs
+data/*.csv
+features/*.csv
+models/*.csv
+strategies/*.csv
+evaluation/*.png
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+env/
+venv/
+.env
+
+# Project specific results
+results.txt
+final_summary.txt
+final_summary.txt
+final_results.txt
+*.log
